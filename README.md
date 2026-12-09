@@ -52,7 +52,7 @@ Research into file-based threat hunting and incident triage: malware loaders, in
 
 The goal is a reusable rule collection with documented indicators, confidence levels, public references, benign-file tests, and known false positives. YARA matches are investigation leads, not proof of compromise; endpoint telemetry and vulnerability inventory provide additional context.
 
-Status: planned research. No production-validated rules published yet.
+[SOC YARA rules and Android/MTD triage tools](soc-yara-rules/README.md) — experimental collection of 17 rules. Production validation pending.
 
 ### AI & local infrastructure
 

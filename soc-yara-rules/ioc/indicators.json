@@ -1,0 +1,596 @@
+[
+  {
+    "platform": "windows",
+    "family": "Lindnor",
+    "type": "sha256",
+    "value": "fc200686175559f4544a5de826905f09a68476d889690a3be40ac32356790cb8",
+    "classification": "malware",
+    "source": "https://www.security.com/threat-intelligence/lindnor-new-backdoor-anubis-ransomware",
+    "reviewed": "2026-12-09"
+  },
+  {
+    "platform": "windows",
+    "family": "Lindnor",
+    "type": "sha256",
+    "value": "5d2dd9caf2ae4a5083dbec16e688040456cdbc31eaeecbab78188e322ed0415b",
+    "classification": "malware",
+    "source": "https://www.security.com/threat-intelligence/lindnor-new-backdoor-anubis-ransomware",
+    "reviewed": "2026-12-09"
+  },
+  {
+    "platform": "windows",
+    "family": "Lindnor",
+    "type": "sha256",
+    "value": "ad9575a9ef2dcc9d2fd2a24376c418549d4b3db5564c22b20081d33cf7629e43",
+    "classification": "malware",
+    "source": "https://www.security.com/threat-intelligence/lindnor-new-backdoor-anubis-ransomware",
+    "reviewed": "2026-12-09"
+  },
+  {
+    "platform": "windows",
+    "family": "Anubis",
+    "type": "sha256",
+    "value": "e69b882218fa2a19fd351741874bfcd10a6ae91076e6a8483795e0e357f8d026",
+    "classification": "malware",
+    "source": "https://www.security.com/threat-intelligence/lindnor-new-backdoor-anubis-ransomware",
+    "reviewed": "2026-12-09"
+  },
+  {
+    "platform": "windows",
+    "family": "Anubis_EDR_tools",
+    "type": "sha256",
+    "value": "6543ee9f89d80b2bcf08e98fb8e9e73a4b144a93c7b2a3f28e35de8f7e7a8a80",
+    "classification": "campaign_tool",
+    "source": "https://www.security.com/threat-intelligence/lindnor-new-backdoor-anubis-ransomware",
+    "reviewed": "2026-12-09"
+  },
+  {
+    "platform": "windows",
+    "family": "Anubis_EDR_tools",
+    "type": "sha256",
+    "value": "83eff3e51b69968a4ddd503b0b1dccfa8829d638f2dc00cc69640a29aea814f1",
+    "classification": "campaign_tool",
+    "source": "https://www.security.com/threat-intelligence/lindnor-new-backdoor-anubis-ransomware",
+    "reviewed": "2026-12-09"
+  },
+  {
+    "platform": "windows",
+    "family": "Anubis_EDR_tools",
+    "type": "sha256",
+    "value": "f8d4142a94269b4258f370ef2292d22a49cd6dee8266a7122f4531e9cc5d9a2f",
+    "classification": "campaign_tool",
+    "source": "https://www.security.com/threat-intelligence/lindnor-new-backdoor-anubis-ransomware",
+    "reviewed": "2026-12-09"
+  },
+  {
+    "platform": "windows",
+    "family": "Anubis_EDR_tools",
+    "type": "sha256",
+    "value": "aa779d811e00a30dfb56b994bdd63424cbf97617af737a218b6aff9f7c3a50f5",
+    "classification": "campaign_tool",
+    "source": "https://www.security.com/threat-intelligence/lindnor-new-backdoor-anubis-ransomware",
+    "reviewed": "2026-12-09"
+  },
+  {
+    "platform": "windows",
+    "family": "Anubis_EDR_tools",
+    "type": "sha256",
+    "value": "854c3e76beb200243ccf6af260e9a2089c2fc545f8f1b34d34c6fe86f2d056c3",
+    "classification": "campaign_tool",
+    "source": "https://www.security.com/threat-intelligence/lindnor-new-backdoor-anubis-ransomware",
+    "reviewed": "2026-12-09"
+  },
+  {
+    "platform": "windows",
+    "family": "Anubis_vulnerable_drivers",
+    "type": "sha256",
+    "value": "5abe477517f51d81061d2e69a9adebdcda80d36667d0afabe103fda4802d33db",
+    "classification": "dual_use",
+    "source": "https://www.security.com/threat-intelligence/lindnor-new-backdoor-anubis-ransomware",
+    "reviewed": "2026-12-09"
+  },
+  {
+    "platform": "windows",
+    "family": "Anubis_vulnerable_drivers",
+    "type": "sha256",
+    "value": "72d0b5615b996cbb01b1ca139e627079094f734da48a0435ffd8480a25d0a258",
+    "classification": "dual_use",
+    "source": "https://www.security.com/threat-intelligence/lindnor-new-backdoor-anubis-ransomware",
+    "reviewed": "2026-12-09"
+  },
+  {
+    "platform": "windows",
+    "family": "Anubis_vulnerable_drivers",
+    "type": "sha256",
+    "value": "e727d0753d2cd0b2f6eeba4cea53aa10b3ff3ed2afeb78f545fcf6d840f85c3e",
+    "classification": "dual_use",
+    "source": "https://www.security.com/threat-intelligence/lindnor-new-backdoor-anubis-ransomware",
+    "reviewed": "2026-12-09"
+  },
+  {
+    "platform": "windows",
+    "family": "Anubis_vulnerable_drivers",
+    "type": "sha256",
+    "value": "9058388d05d984ca691a23ee70fcdbd3266c5cdc68ebc5aed95c67f1c502bc75",
+    "classification": "dual_use",
+    "source": "https://www.security.com/threat-intelligence/lindnor-new-backdoor-anubis-ransomware",
+    "reviewed": "2026-12-09"
+  },
+  {
+    "platform": "windows",
+    "family": "Anubis_vulnerable_drivers",
+    "type": "sha256",
+    "value": "2fdfdd13a0c548bb68c9d5aa8599a9265d4659da3e237fe7a42ac6ac06b9a06a",
+    "classification": "dual_use",
+    "source": "https://www.security.com/threat-intelligence/lindnor-new-backdoor-anubis-ransomware",
+    "reviewed": "2026-12-09"
+  },
+  {
+    "platform": "windows",
+    "family": "Lunex",
+    "type": "sha256",
+    "value": "38e90affe37342ee36917cdc535fe9bf04589afa8430eb8d1ba1016adcfc1878",
+    "classification": "malware",
+    "source": "https://www.ontinue.com/resource/lunex-unmasked-a-new-information-stealer-deployed-through-byovd",
+    "reviewed": "2026-12-09"
+  },
+  {
+    "platform": "windows",
+    "family": "Lunex",
+    "type": "sha256",
+    "value": "bf14cd6c3328ebd08e940478b5d1da04e9e5aa576d045d41950bf4f1e2456dd8",
+    "classification": "malware",
+    "source": "https://www.ontinue.com/resource/lunex-unmasked-a-new-information-stealer-deployed-through-byovd",
+    "reviewed": "2026-12-09"
+  },
+  {
+    "platform": "windows",
+    "family": "Lunex",
+    "type": "sha256",
+    "value": "06f434695f93d7fd11eeff71358ff69fed79d310a66d993bbcc4ff979c117c90",
+    "classification": "malware",
+    "source": "https://www.ontinue.com/resource/lunex-unmasked-a-new-information-stealer-deployed-through-byovd",
+    "reviewed": "2026-12-09"
+  },
+  {
+    "platform": "windows",
+    "family": "Lunex_BYOVD_driver",
+    "type": "sha256",
+    "value": "6e8b49cf70bf854e8c59c7d27cefa89406caf8978461190dabb86dafcd8554e1",
+    "classification": "dual_use",
+    "source": "https://www.ontinue.com/resource/lunex-unmasked-a-new-information-stealer-deployed-through-byovd",
+    "reviewed": "2026-12-09"
+  },
+  {
+    "platform": "android",
+    "family": "TZRat",
+    "type": "sha1",
+    "value": "782daa66b0b57cb4d475d0409c1cdb35735e3c03",
+    "classification": "malware",
+    "source": "https://www.eset.com/blog/en/research/silent-takeover-new-android-malware-secretly-streams-screens/",
+    "reviewed": "2026-12-09"
+  },
+  {
+    "platform": "android",
+    "family": "TZRat",
+    "type": "sha1",
+    "value": "043c2eda6f91dcdac7e1cd3ce38232e80b416194",
+    "classification": "malware",
+    "source": "https://www.eset.com/blog/en/research/silent-takeover-new-android-malware-secretly-streams-screens/",
+    "reviewed": "2026-12-09"
+  },
+  {
+    "platform": "android",
+    "family": "Keenadu",
+    "type": "md5",
+    "value": "bccd56a6b6c9496ff1acd40628edd25e",
+    "classification": "malware",
+    "source": "https://securelist.com/keenadu-android-backdoor/118913/",
+    "reviewed": "2026-12-09"
+  },
+  {
+    "platform": "android",
+    "family": "Keenadu",
+    "type": "md5",
+    "value": "c4c0e65a5c56038034555ec4a09d3a37",
+    "classification": "malware",
+    "source": "https://securelist.com/keenadu-android-backdoor/118913/",
+    "reviewed": "2026-12-09"
+  },
+  {
+    "platform": "android",
+    "family": "Keenadu",
+    "type": "md5",
+    "value": "cb9f86c02f756fb9afdb2fe1ad0184ee",
+    "classification": "malware",
+    "source": "https://securelist.com/keenadu-android-backdoor/118913/",
+    "reviewed": "2026-12-09"
+  },
+  {
+    "platform": "android",
+    "family": "Keenadu",
+    "type": "md5",
+    "value": "f59ad0c8e47228b603efc0ff790d4a0c",
+    "classification": "malware",
+    "source": "https://securelist.com/keenadu-android-backdoor/118913/",
+    "reviewed": "2026-12-09"
+  },
+  {
+    "platform": "android",
+    "family": "Keenadu",
+    "type": "md5",
+    "value": "f9b740dd08df6c66009b27c618f1e086",
+    "classification": "malware",
+    "source": "https://securelist.com/keenadu-android-backdoor/118913/",
+    "reviewed": "2026-12-09"
+  },
+  {
+    "platform": "android",
+    "family": "Keenadu",
+    "type": "md5",
+    "value": "02c4c7209b82bbed19b962fb61ad2de3",
+    "classification": "malware",
+    "source": "https://securelist.com/keenadu-android-backdoor/118913/",
+    "reviewed": "2026-12-09"
+  },
+  {
+    "platform": "android",
+    "family": "Keenadu",
+    "type": "md5",
+    "value": "185220652fbbc266d4fdf3e668c26e59",
+    "classification": "malware",
+    "source": "https://securelist.com/keenadu-android-backdoor/118913/",
+    "reviewed": "2026-12-09"
+  },
+  {
+    "platform": "android",
+    "family": "Keenadu",
+    "type": "md5",
+    "value": "36db58957342024f9bc1cdecf2f163d6",
+    "classification": "malware",
+    "source": "https://securelist.com/keenadu-android-backdoor/118913/",
+    "reviewed": "2026-12-09"
+  },
+  {
+    "platform": "android",
+    "family": "Keenadu",
+    "type": "md5",
+    "value": "4964743c742bb899527017b8d06d4eaa",
+    "classification": "malware",
+    "source": "https://securelist.com/keenadu-android-backdoor/118913/",
+    "reviewed": "2026-12-09"
+  },
+  {
+    "platform": "android",
+    "family": "Keenadu",
+    "type": "md5",
+    "value": "58f282540ab1bd5ccfb632ef0d273654",
+    "classification": "malware",
+    "source": "https://securelist.com/keenadu-android-backdoor/118913/",
+    "reviewed": "2026-12-09"
+  },
+  {
+    "platform": "android",
+    "family": "Keenadu",
+    "type": "md5",
+    "value": "59aee75ece46962c4eb09de78edaa3fa",
+    "classification": "malware",
+    "source": "https://securelist.com/keenadu-android-backdoor/118913/",
+    "reviewed": "2026-12-09"
+  },
+  {
+    "platform": "android",
+    "family": "Keenadu",
+    "type": "md5",
+    "value": "8d493346cb84fbbfdb5187ae046ab8d3",
+    "classification": "malware",
+    "source": "https://securelist.com/keenadu-android-backdoor/118913/",
+    "reviewed": "2026-12-09"
+  },
+  {
+    "platform": "android",
+    "family": "Keenadu",
+    "type": "md5",
+    "value": "9d16a10031cddd222d26fcb5aa88a009",
+    "classification": "malware",
+    "source": "https://securelist.com/keenadu-android-backdoor/118913/",
+    "reviewed": "2026-12-09"
+  },
+  {
+    "platform": "android",
+    "family": "Keenadu",
+    "type": "md5",
+    "value": "a191b683a9307276f0fc68a2a9253da1",
+    "classification": "malware",
+    "source": "https://securelist.com/keenadu-android-backdoor/118913/",
+    "reviewed": "2026-12-09"
+  },
+  {
+    "platform": "android",
+    "family": "Keenadu",
+    "type": "md5",
+    "value": "65f290dd99f9113592fba90ea10cb9b3",
+    "classification": "malware",
+    "source": "https://securelist.com/keenadu-android-backdoor/118913/",
+    "reviewed": "2026-12-09"
+  },
+  {
+    "platform": "android",
+    "family": "Keenadu",
+    "type": "md5",
+    "value": "68990fbc668b3d2cfbefed874bb24711",
+    "classification": "malware",
+    "source": "https://securelist.com/keenadu-android-backdoor/118913/",
+    "reviewed": "2026-12-09"
+  },
+  {
+    "platform": "android",
+    "family": "Keenadu",
+    "type": "md5",
+    "value": "6d93fb8897bf94b62a56aca31961756a",
+    "classification": "malware",
+    "source": "https://securelist.com/keenadu-android-backdoor/118913/",
+    "reviewed": "2026-12-09"
+  },
+  {
+    "platform": "android",
+    "family": "Keenadu",
+    "type": "md5",
+    "value": "d840a70f2610b78493c41b1a344b6893",
+    "classification": "malware",
+    "source": "https://securelist.com/keenadu-android-backdoor/118913/",
+    "reviewed": "2026-12-09"
+  },
+  {
+    "platform": "android",
+    "family": "Keenadu",
+    "type": "md5",
+    "value": "382764921919868d810a5cf0391ea193",
+    "classification": "malware",
+    "source": "https://securelist.com/keenadu-android-backdoor/118913/",
+    "reviewed": "2026-12-09"
+  },
+  {
+    "platform": "android",
+    "family": "Keenadu",
+    "type": "md5",
+    "value": "d07eb2db2621c425bda0f046b736e372",
+    "classification": "malware",
+    "source": "https://securelist.com/keenadu-android-backdoor/118913/",
+    "reviewed": "2026-12-09"
+  },
+  {
+    "platform": "android",
+    "family": "Keenadu",
+    "type": "md5",
+    "value": "f53c6ee141df2083e0200a514ba19e32",
+    "classification": "malware",
+    "source": "https://securelist.com/keenadu-android-backdoor/118913/",
+    "reviewed": "2026-12-09"
+  },
+  {
+    "platform": "android",
+    "family": "GreedyRat",
+    "type": "md5",
+    "value": "1db2b8ba7460b55ebea8920d2814b7bf",
+    "classification": "malware",
+    "source": "https://blog.xlab.qianxin.com/greedyrat-turns-android-tv-boxes-into-a-money-printing-cloud-phone-farm-proxyjacking-empire/",
+    "reviewed": "2026-12-09"
+  },
+  {
+    "platform": "android",
+    "family": "GreedyRat",
+    "type": "sha256",
+    "value": "9a33dac2952da554cbc5231152fe2408aff3b9176bfd1fad92414764602cc4db",
+    "classification": "malware",
+    "source": "https://blog.xlab.qianxin.com/greedyrat-turns-android-tv-boxes-into-a-money-printing-cloud-phone-farm-proxyjacking-empire/",
+    "reviewed": "2026-12-09"
+  },
+  {
+    "platform": "android",
+    "family": "BADBOX_variant",
+    "type": "md5",
+    "value": "3d185f30b00270e7e30fc4e29a68237f",
+    "classification": "malware",
+    "source": "https://securelist.com/keenadu-android-backdoor/118913/",
+    "reviewed": "2026-12-09"
+  },
+  {
+    "platform": "android",
+    "family": "TZRat",
+    "type": "domain",
+    "value": "3z4.xyz",
+    "classification": "network_context",
+    "source": "https://www.eset.com/blog/en/research/silent-takeover-new-android-malware-secretly-streams-screens/",
+    "reviewed": "2026-12-09"
+  },
+  {
+    "platform": "android",
+    "family": "TZRat",
+    "type": "domain",
+    "value": "a2d.pw",
+    "classification": "network_context",
+    "source": "https://www.eset.com/blog/en/research/silent-takeover-new-android-malware-secretly-streams-screens/",
+    "reviewed": "2026-12-09"
+  },
+  {
+    "platform": "android",
+    "family": "TZRat",
+    "type": "domain",
+    "value": "v5.p9a.xyz",
+    "classification": "network_context",
+    "source": "https://www.eset.com/blog/en/research/silent-takeover-new-android-malware-secretly-streams-screens/",
+    "reviewed": "2026-12-09"
+  },
+  {
+    "platform": "android",
+    "family": "TZRat",
+    "type": "domain",
+    "value": "4ad.pw",
+    "classification": "network_context",
+    "source": "https://www.eset.com/blog/en/research/silent-takeover-new-android-malware-secretly-streams-screens/",
+    "reviewed": "2026-12-09"
+  },
+  {
+    "platform": "android",
+    "family": "TZRat",
+    "type": "domain",
+    "value": "13d.pw",
+    "classification": "network_context",
+    "source": "https://www.eset.com/blog/en/research/silent-takeover-new-android-malware-secretly-streams-screens/",
+    "reviewed": "2026-12-09"
+  },
+  {
+    "platform": "android",
+    "family": "TZRat",
+    "type": "domain",
+    "value": "2x1.xyz",
+    "classification": "network_context",
+    "source": "https://www.eset.com/blog/en/research/silent-takeover-new-android-malware-secretly-streams-screens/",
+    "reviewed": "2026-12-09"
+  },
+  {
+    "platform": "android",
+    "family": "TZRat",
+    "type": "domain",
+    "value": "g5k.xyz",
+    "classification": "network_context",
+    "source": "https://www.eset.com/blog/en/research/silent-takeover-new-android-malware-secretly-streams-screens/",
+    "reviewed": "2026-12-09"
+  },
+  {
+    "platform": "android",
+    "family": "TZRat",
+    "type": "domain",
+    "value": "1f46k.sbs",
+    "classification": "network_context",
+    "source": "https://www.eset.com/blog/en/research/silent-takeover-new-android-malware-secretly-streams-screens/",
+    "reviewed": "2026-12-09"
+  },
+  {
+    "platform": "android",
+    "family": "GreedyRat",
+    "type": "domain",
+    "value": "aibigdatausa.com",
+    "classification": "historical_network_context",
+    "source": "https://blog.xlab.qianxin.com/greedyrat-turns-android-tv-boxes-into-a-money-printing-cloud-phone-farm-proxyjacking-empire/",
+    "reviewed": "2026-12-09"
+  },
+  {
+    "platform": "android",
+    "family": "GreedyRat",
+    "type": "domain",
+    "value": "iot.pansy.pw",
+    "classification": "historical_network_context",
+    "source": "https://blog.xlab.qianxin.com/greedyrat-turns-android-tv-boxes-into-a-money-printing-cloud-phone-farm-proxyjacking-empire/",
+    "reviewed": "2026-12-09"
+  },
+  {
+    "platform": "android",
+    "family": "Keenadu",
+    "type": "domain",
+    "value": "keepgo123.com",
+    "classification": "network_context",
+    "source": "https://securelist.com/keenadu-android-backdoor/118913/",
+    "reviewed": "2026-12-09"
+  },
+  {
+    "platform": "android",
+    "family": "Keenadu",
+    "type": "domain",
+    "value": "gsonx.com",
+    "classification": "network_context",
+    "source": "https://securelist.com/keenadu-android-backdoor/118913/",
+    "reviewed": "2026-12-09"
+  },
+  {
+    "platform": "android",
+    "family": "BADBOX3",
+    "type": "domain",
+    "value": "api.drgdj.top",
+    "classification": "network_context",
+    "source": "https://www.humansecurity.com/learn/blog/satori-threat-intelligence-disruption-badbox-3-0-hides-the-largest-ad-fraud-operation-ever-disclosed-inside-infected-tv-boxes/",
+    "reviewed": "2026-12-09"
+  },
+  {
+    "platform": "android",
+    "family": "BADBOX3",
+    "type": "domain",
+    "value": "file.drgdj.top",
+    "classification": "network_context",
+    "source": "https://www.humansecurity.com/learn/blog/satori-threat-intelligence-disruption-badbox-3-0-hides-the-largest-ad-fraud-operation-ever-disclosed-inside-infected-tv-boxes/",
+    "reviewed": "2026-12-09"
+  },
+  {
+    "platform": "android",
+    "family": "BADBOX3",
+    "type": "domain",
+    "value": "gh.drgdj.top",
+    "classification": "network_context",
+    "source": "https://www.humansecurity.com/learn/blog/satori-threat-intelligence-disruption-badbox-3-0-hides-the-largest-ad-fraud-operation-ever-disclosed-inside-infected-tv-boxes/",
+    "reviewed": "2026-12-09"
+  },
+  {
+    "platform": "android",
+    "family": "BADBOX3",
+    "type": "domain",
+    "value": "api.pixelpioneerss.com",
+    "classification": "network_context",
+    "source": "https://www.humansecurity.com/learn/blog/satori-threat-intelligence-disruption-badbox-3-0-hides-the-largest-ad-fraud-operation-ever-disclosed-inside-infected-tv-boxes/",
+    "reviewed": "2026-12-09"
+  },
+  {
+    "platform": "android",
+    "family": "BADBOX3",
+    "type": "domain",
+    "value": "bur.thedynamicleap.com",
+    "classification": "network_context",
+    "source": "https://www.humansecurity.com/learn/blog/satori-threat-intelligence-disruption-badbox-3-0-hides-the-largest-ad-fraud-operation-ever-disclosed-inside-infected-tv-boxes/",
+    "reviewed": "2026-12-09"
+  },
+  {
+    "platform": "android",
+    "family": "Vo1d",
+    "type": "path",
+    "value": "/system/xbin/vo1d",
+    "classification": "artifact_context",
+    "source": "https://news.drweb.com/show/?i=14900",
+    "reviewed": "2026-12-09"
+  },
+  {
+    "platform": "android",
+    "family": "Vo1d",
+    "type": "path",
+    "value": "/system/xbin/wd",
+    "classification": "artifact_context",
+    "source": "https://news.drweb.com/show/?i=14900",
+    "reviewed": "2026-12-09"
+  },
+  {
+    "platform": "android",
+    "family": "Vo1d",
+    "type": "path",
+    "value": "/system/bin/debuggerd_real",
+    "classification": "artifact_context",
+    "source": "https://news.drweb.com/show/?i=14900",
+    "reviewed": "2026-12-09"
+  },
+  {
+    "platform": "windows",
+    "family": "Lindnor",
+    "type": "domain",
+    "value": "msrcontrib.com",
+    "classification": "network_context",
+    "source": "https://www.security.com/threat-intelligence/lindnor-new-backdoor-anubis-ransomware",
+    "reviewed": "2026-12-09"
+  },
+  {
+    "platform": "windows",
+    "family": "Lindnor",
+    "type": "domain",
+    "value": "cfgsync-relay.eastus.cloudapp.azure.com",
+    "classification": "network_context",
+    "source": "https://www.security.com/threat-intelligence/lindnor-new-backdoor-anubis-ransomware",
+    "reviewed": "2026-12-09"
+  }
+]
