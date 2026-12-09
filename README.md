@@ -46,6 +46,15 @@ Cybersecurity engineering with a focus on security operations, threat hunting, r
 - Automation of operational tasks using Python and PowerShell.
 - Defensive research into endpoint, mobile and network security.
 
+### Microsoft Defender detection research
+
+I am working on YARA rules for suspicious files associated with endpoint security exploitation and tampering. The initial research targets recent Microsoft Defender vulnerabilities:
+
+- [CVE-2026-135332](https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-135332) — December 2026 remote code execution.
+- [CVE-2026-122194](https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-122194) — November 2026 remote code execution.
+
+The work separates vulnerable engine inventory from exploit artifact detection. Rules will be based on documented indicators and tested against benign files and authorized laboratory samples before publication. No CVE-specific YARA signature has been validated yet.
+
 ### AI & local infrastructure
 
 - Local LLM experimentation and resource-aware inference.
