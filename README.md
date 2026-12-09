@@ -46,13 +46,13 @@ Cybersecurity engineering with a focus on security operations, threat hunting, r
 - Automation of operational tasks using Python and PowerShell.
 - Defensive research into endpoint, mobile and network security.
 
-### YARA detection engineering for SOC teams
+### [NADSEC BLUEOPS](https://github.com/nadsec-labs/NADSEC-BLUEOPS)
 
-Research into file-based threat hunting and incident triage: malware loaders, infostealers, ransomware, malicious scripts, and tools associated with antivirus or EDR tampering.
+Blue Team detection engineering and incident triage: YARA, endpoint threat hunting, Android artifact analysis and offline MTD telemetry correlation.
 
-The goal is a reusable rule collection with documented indicators, confidence levels, public references, benign-file tests, and known false positives. YARA matches are investigation leads, not proof of compromise; endpoint telemetry and vulnerability inventory provide additional context.
+[Project repository](https://github.com/nadsec-labs/NADSEC-BLUEOPS) · [Detection rules](https://github.com/nadsec-labs/NADSEC-BLUEOPS/tree/main/rules) · [Apache-2.0](https://github.com/nadsec-labs/NADSEC-BLUEOPS/blob/main/LICENSE)
 
-[SOC YARA rules and Android/MTD triage tools](soc-yara-rules/README.md) — experimental collection of 17 rules. Production validation pending.
+17 experimental rules and 66 public indicators. Production validation pending.
 
 ### AI & local infrastructure
 
