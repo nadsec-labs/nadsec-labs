@@ -24,12 +24,14 @@ Exact fingerprints cover known files only. MD5/SHA-1 are legacy IOC identifiers,
 Python 3.10+ and Android SDK platform-tools for ADB. Install YARA for file scans and tests:
 
 ```sh
+cd soc-yara-rules
+mkdir reports
 python -m pip install -r requirements.txt
 python -m unittest discover -s tests -v
-python scripts/triage.py --out reports-file.json file authorized-sample.apk --apk
+python scripts/triage.py --out reports/file.json file authorized-sample.apk --apk
 adb devices
-python scripts/triage.py --out reports-adb.json adb --serial YOUR_AUTHORIZED_SERIAL --package com.example.app
-python scripts/triage.py --out reports-mtd.json csv authorized-export.csv --column domain=URL --column sha256=SHA256
+python scripts/triage.py --out reports/adb.json adb --serial YOUR_AUTHORIZED_SERIAL --package com.example.app
+python scripts/triage.py --out reports/mtd.json csv authorized-export.csv --column domain=URL --column sha256=SHA256
 ```
 
 Reports must be kept outside Git. Existing report files are never overwritten. Exit 1 = match, 2 = error/incomplete checks, 0 = no match with no reported errors (still limited scope). ADB does not root, install, change settings, collect messages, account data or device IDs, or enable debugging. It hashes selected system libraries, known paths and explicitly selected APKs. Missing/protected files are not proof of absence. A compromised OS may misrepresent results. An unlocked bootloader, debug setting or accessibility service alone is not malware. APK file scan inspects bounded DEX/native members locally, not arbitrary nested archives; it does not execute content.

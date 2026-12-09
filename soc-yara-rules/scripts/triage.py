@@ -133,10 +133,12 @@ def adb_scan(args, iocs):
             continue
         for algo in ALGOS:
             result = read("hash_" + algo, algo + "sum", shlex.quote(path))
-            if result:
-                for item in match(iocs, algo, result.split()[0], "android"):
-                    hits.append({"artifact": "apk" if path.endswith(".apk") else "system_file",
-                                 "indicator": item})
+            if not result or not re.fullmatch(r"[a-fA-F0-9]{%d}" % ALGOS[algo], result.split()[0]):
+                errors.append({"check": "hash_" + algo, "reason": "missing_or_invalid_digest"})
+                continue
+            for item in match(iocs, algo, result.split()[0], "android"):
+                hits.append({"artifact": "apk" if path.endswith(".apk") else "system_file",
+                             "indicator": item})
     return {"mode": "adb", "files_checked": checked, "matches": hits,
             "observations": observations, "errors": errors, "coverage": "partial_by_design"}
 

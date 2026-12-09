@@ -22,3 +22,16 @@ __pycache__/
 CLAUDE.md
 AGENTS.md
 HANDOFF.md
+
+# Local reports and exports: only the reviewed public IOC JSON is tracked.
+*.json
+!ioc/indicators.json
+*.jsonl
+*.xlsx
+*.xml
+*.txt
+!requirements.txt
+*.db
+*.sqlite*
+*.tar*
+*.gz

@@ -1,0 +1,26 @@
+# Never commit operational data or local credentials.
+.env
+.env.*
+*.pem
+*.key
+*.pfx
+*.p12
+*.pcap*
+*.log
+*.csv
+*.xlsx
+*.apk
+*.dex
+*.exe
+*.sys
+*.zip
+*.jsonl
+reports/
+reports*.json
+samples/
+evidence/
+.claude/
+.codex/
+CLAUDE.md
+AGENTS.md
+HANDOFF.md
