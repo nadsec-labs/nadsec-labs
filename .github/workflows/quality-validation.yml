@@ -1,0 +1,27 @@
+name: Quality validation
+on:
+  push:
+  pull_request:
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  validate:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@11bd71901bbe5b1630ceea73d27597364c9af683
+        with:
+          persist-credentials: false
+      - name: Check tracked shell and Python syntax
+        shell: bash
+        run: |
+          set -euo pipefail
+          while IFS= read -r -d '' file; do
+            case "$file" in
+              *.sh) bash -n "$file" ;;
+              *.py) python3 -c 'import ast,sys,tokenize; f=tokenize.open(sys.argv[1]); ast.parse(f.read(), filename=sys.argv[1])' "$file" ;;
+            esac
+          done < <(git ls-files -z)
+      - name: Check patch whitespace
+        run: git show --format= --check HEAD
