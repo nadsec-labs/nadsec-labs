@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1600" height="420" viewBox="0 0 1600 420" role="img" aria-labelledby="title desc">
+<title id="title">NadSec Labs</title>
+<desc id="desc">Diagnostiquer. Sécuriser. Automatiser. Triage défensif, Linux embarqué et qualité des builds.</desc>
+<defs><linearGradient id="bg"><stop stop-color="#101217"/><stop offset="1" stop-color="#20252c"/></linearGradient><pattern id="diag" width="22" height="22" patternUnits="userSpaceOnUse" patternTransform="rotate(32)"><path d="M0 0V22" stroke="#fff" opacity=".045" stroke-width="2"/></pattern></defs>
+<rect width="1600" height="420" fill="url(#bg)"/><rect width="1600" height="420" fill="url(#diag)"/>
+<path d="M35 21H1562L1580 39V382L1562 400H38L20 382V38Z" fill="none" stroke="#59616b" stroke-width="2"/>
+<path d="M35 21H229M20 38V86M1580 336V382L1562 400H1400" fill="none" stroke="#ffb448" stroke-width="4"/>
+<path d="M1009 208h62l13-16 12 28 17-44 17 58 16-26h46m160 0h46l23-30h94m-117 30 24 30h93m-165 0h47l35 43h65m-154-106h47l32-42h73" fill="none" stroke="#ffd394" stroke-width="3"/>
+<path d="M1202 156h128l23 24v59l-23 23h-128l-24-23v-59z" fill="#181c22" stroke="#ffb448" stroke-width="3"/>
+<path d="m1219 192 22 17-22 17m43 2h45" fill="none" stroke="#ffb448" stroke-width="5"/>
+<g fill="#ffb448"><circle cx="1518" cy="178" r="5"/><circle cx="1518" cy="238" r="5"/><circle cx="1509" cy="132" r="5"/><circle cx="1509" cy="281" r="5"/></g>
+<g font-family="DejaVu Sans,Arial,sans-serif">
+<text x="79" y="106" fill="#c1c8d0" font-family="monospace" font-size="24" letter-spacing="3">SOC / LINUX / CI</text>
+<text x="74" y="207" fill="#f3f5f7" font-size="92" font-weight="800" letter-spacing="3">NADSEC LABS</text>
+<text x="80" y="281" fill="#ffbd62" font-size="42" font-weight="700">Diagnostiquer. Sécuriser. Automatiser.</text>
+<text x="82" y="337" fill="#d0d5da" font-size="25">Triage défensif · Linux embarqué · Qualité des builds</text>
+</g></svg>
