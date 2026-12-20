@@ -1,3 +1,5 @@
+![NadSec Labs: Diagnostiquer. Sécuriser. Automatiser. SOC incident analysis, Linux and reverse engineering, automation and local AI.](assets/nadsec-labs-banner.png)
+
 # NadSec Labs
 
 I use low-cost hardware to study embedded Linux and build defensive tooling. The public work here is split between an Allwinner TV-box lab and a small set of detection and triage tools.
